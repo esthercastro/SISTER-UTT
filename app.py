@@ -138,7 +138,7 @@ class UTTRequestHandler(http.server.SimpleHTTPRequestHandler):
 
 if __name__ == "__main__":
     print("==================================================")
-    print("  Mapeo Territorial UTT - Servidor Local Python   ")
+    print("  Mapeo Territorial ECAS - Servidor Local Python   ")
     print(f"  Disponible en: http://localhost:{PORT}         ")
     print("==================================================")
     socketserver.TCPServer.allow_reuse_address = True
